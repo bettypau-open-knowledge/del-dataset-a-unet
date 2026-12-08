@@ -40,10 +40,10 @@ para después integrarlos progresivamente en proyectos completos.
 
 | | Sección | ¿Qué encontrarás? |
 |---|---|---|
-| 🗓️ | **[Módulos](modulos/modulos.md)** | Recorrido del taller, contenidos, actividades y materiales |
-| 🧪 | **[Prácticas](practicas/practicas.md)** | Ejemplos, ejercicios y actividades para poner en práctica los conceptos del taller |
-| 📖 | **[Recursos](recursos/recursos.md)** | Guías, referencias y material de consulta |
-| 🚀 | **Proyectos** | Aplicaciones completas desarrolladas a lo largo del taller |
+| 🗓️ | **[Módulos](modulos/modulos.md)** | Recorrido del taller, contenidos, actividades y materiales. |
+| 🧪 | **[Prácticas](practicas/practicas.md)** | Ejemplos, ejercicios y actividades para poner en práctica los conceptos del taller. |
+| 📖 | **[Recursos](recursos/recursos.md)** | Guías, referencias y material de consulta. |
+| 🚀 | **[Proyecto](https://github.com/bettypau-open-knowledge/del-dataset-a-unet_proyecto-segmentacion)** | Integración práctica de los contenidos del taller. |
 
 
 ### 📽️ Presentación del taller
