@@ -23,49 +23,49 @@ Selecciona la versión que corresponda a la arquitectura de tu computadora (x64 
 Ejecuta el instalador. Se deben seleccionar diferentes opciones en los cuadros de diálogo, sin embargo, la mayor parte se dejan en su opción por default.
 
 - Pantalla de instalación 1
-![Instalación Git, pantalla 1](../../assets/imagenes/instalar_git_windows/1_git_win_1.png)
+![Instalación Git, pantalla 1](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_1.png)
 
 - Pantalla de instalación 2
-![Instalación Git, pantalla 2](../../assets/imagenes/instalar_git_windows/1_git_win_2.png)
+![Instalación Git, pantalla 2](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_2.png)
 
 - Pantalla de instalación 3
-![Instalación Git, pantalla 3](../../assets/imagenes/instalar_git_windows/1_git_win_3.png)
+![Instalación Git, pantalla 3](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_3.png)
 
 - Pantalla de instalación 4
-![Instalación Git, pantalla 4](../../assets/imagenes/instalar_git_windows/1_git_win_4.png)
+![Instalación Git, pantalla 4](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_4.png)
 
 - Pantalla de instalación 5
-![Instalación Git, pantalla 5](../../assets/imagenes/instalar_git_windows/1_git_win_5.png)
+![Instalación Git, pantalla 5](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_5.png)
 
 - Pantalla de instalación 6
-![Instalación Git, pantalla 6](../../assets/imagenes/instalar_git_windows/1_git_win_6.png)
+![Instalación Git, pantalla 6](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_6.png)
 
 - Pantalla de instalación 7
-![Instalación Git, pantalla 7](../../assets/imagenes/instalar_git_windows/1_git_win_7.png)
+![Instalación Git, pantalla 7](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_7.png)
 
 - Pantalla de instalación 8
-![Instalación Git, pantalla 8](../../assets/imagenes/instalar_git_windows/1_git_win_8.png)
+![Instalación Git, pantalla 8](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_8.png)
 
 - Pantalla de instalación 9
-![Instalación Git, pantalla 9](../../assets/imagenes/instalar_git_windows/1_git_win_9.png)
+![Instalación Git, pantalla 9](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_9.png)
 
 - Pantalla de instalación 10
-![Instalación Git, pantalla 10](../../assets/imagenes/instalar_git_windows/1_git_win_10.png)
+![Instalación Git, pantalla 10](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_10.png)
 
 - Pantalla de instalación 11
-![Instalación Git, pantalla 11](../../assets/imagenes/instalar_git_windows/1_git_win_11.png)
+![Instalación Git, pantalla 11](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_11.png)
 
 - Pantalla de instalación 12
-![Instalación Git, pantalla 12](../../assets/imagenes/instalar_git_windows/1_git_win_12.png)
+![Instalación Git, pantalla 12](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_12.png)
 
 - Pantalla de instalación 13
-![Instalación Git, pantalla 13](../../assets/imagenes/instalar_git_windows/1_git_win_13.png)
+![Instalación Git, pantalla 13](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_13.png)
 
 - Pantalla de instalación 14
-![Instalación Git, pantalla 14](../../assets/imagenes/instalar_git_windows/1_git_win_14.png)
+![Instalación Git, pantalla 14](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_14.png)
 
 - Pantalla de instalación 15
-![Instalación Git, pantalla 15](../../assets/imagenes/instalar_git_windows/1_git_win_15.png)
+![Instalación Git, pantalla 15](../../assets/imagenes/modulo_01/instalar_git_windows/1_git_win_15.png)
 
 ## ✅ Verifica la instalación
 

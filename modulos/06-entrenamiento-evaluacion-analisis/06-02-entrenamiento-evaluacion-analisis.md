@@ -42,6 +42,11 @@ En las actividades prácticas aplicaremos los conceptos estudiados para:
 - Obtener métricas como Precision, Recall, Dice/F1, IoU, Accuracy y Specificity.
 - Comparar las máscaras reales y predichas para interpretar los resultados.
 
+> [!IMPORTANT]
+> Revisa el proyecto integrador para encontrar estas actividades.
+>
+> **[Proyecto integrador →](https://github.com/bettypau-open-knowledge/del-dataset-a-unet_proyecto-segmentacion)**
+
 ---
 
 [← Volver al repositorio principal del taller](https://github.com/bettypau-open-knowledge/del-dataset-a-unet)

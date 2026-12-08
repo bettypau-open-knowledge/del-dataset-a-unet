@@ -31,9 +31,7 @@ del proyecto.
 Ejercicios para explorar la estructura, organización, lectura y análisis
 de datasets.
 
-| Sección | Descripción |
-|---|---|
-| Próximamente | Se agregarán conforme avance el taller. |
+[Ingeniería del dataset →](./02-ingenieria-del-dataset/README.md)
 
 ---
 
@@ -42,9 +40,7 @@ de datasets.
 Ejercicios de operaciones sobre imágenes y máscaras utilizadas en problemas
 de segmentación.
 
-| Sección | Descripción |
-|---|---|
-| Próximamente | Se agregarán conforme avance el taller. |
+[Procesamiento de imágenes y máscaras →](./03-procesamiento-de-imagenes-y-mascaras/README.md)
 
 ---
 
@@ -53,9 +49,7 @@ de segmentación.
 Ejercicios relacionados con la preparación de datos, particiones,
 transformaciones y construcción del pipeline.
 
-| Sección | Descripción |
-|---|---|
-| Próximamente | Se agregarán conforme avance el taller. |
+[Diseño experimental y pipeline de datos →](./04-diseno-experimental-y-pipeline-datos/README.md)
 
 ---
 
@@ -64,9 +58,7 @@ transformaciones y construcción del pipeline.
 Ejercicios para comprender operaciones y componentes utilizados en redes
 neuronales convolucionales y en la arquitectura U-Net.
 
-| Sección | Descripción |
-|---|---|
-| Próximamente | Se agregarán conforme avance el taller. |
+[De la convolución a U-Net →](./05-de-la-convolucion-a-u-net/README.md)
 
 ---
 
@@ -75,9 +67,7 @@ neuronales convolucionales y en la arquitectura U-Net.
 Ejercicios relacionados con entrenamiento, métricas, visualización
 e interpretación de resultados.
 
-| Sección | Descripción |
-|---|---|
-| Próximamente | Se agregarán conforme avance el taller. |
+[Entrenamiento, evaluación y análisis →](./06-entrenamiento-evaluacion-analisis/README.md)
 
 ---
 
