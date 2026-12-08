@@ -67,7 +67,7 @@ Los módulos podrán incluir:
 
 Si estás siguiendo el taller por primera vez, comienza por:
 
-### [01 · Entorno de desarrollo y reproducibilidad →](./01-entorno-y-reproducibilidad/01-entorno-y-reproducibilidad_0.md)
+### [01 · Entorno de desarrollo y reproducibilidad →](./01-entorno-y-reproducibilidad/01-01-entorno-y-reproducibilidad.md)
 
 Los módulos están diseñados para avanzar progresivamente, por lo que algunos
 contenidos utilizan conceptos y herramientas introducidos anteriormente.
